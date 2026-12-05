@@ -11,6 +11,9 @@
       margin: 0;
       background: #ffffff;
       overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
     }
 
     .el-gallery-wrap {
@@ -20,6 +23,7 @@
       padding: 0 20px;
       color: #1c2026;
       font-family: "Century Gothic", -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+      flex: 1 0 auto;
     }
 
     .el-hero {
@@ -283,6 +287,49 @@
       line-height: 1.7;
     }
 
+    /* 與 elementslab.net 主站一致的滿版頁尾 */
+    .el-main-footer {
+      width: 100%;
+      background: #a4c2a5;
+      color: #1c241e;
+      text-align: center;
+      padding: 36px 20px 32px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    .el-footer-brand {
+      display: inline-block;
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      color: #1c241e;
+      text-decoration: none;
+    }
+
+    .el-footer-tagline {
+      margin: 0 0 26px;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      color: #243026;
+    }
+
+    .el-footer-divider {
+      max-width: 960px;
+      width: 100%;
+      height: 1px;
+      margin: 0 auto 22px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.42);
+    }
+
+    .el-footer-copy {
+      margin: 0;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: #2c382e;
+    }
+
     @media (max-width: 860px) {
       .el-grid-3 { grid-template-columns: 1fr; }
       .el-light-stage { padding: 20px 16px 16px; }
@@ -290,6 +337,8 @@
       .el-hero-footer { padding: 14px 18px; }
       .el-hero-footer h1 { font-size: 20px; }
       .el-project-desc { min-height: auto; }
+      .el-main-footer { padding: 30px 16px 26px; }
+      .el-footer-brand { font-size: 19px; }
     }
   </style>
 </head>
@@ -354,7 +403,7 @@
           <div>
             <div class="el-card-top">
               <h2 class="el-project-title">Back to 1940</h2>
-              <a class="el-go3d-btn" href="/1969tainan/">Go 3D →</a>
+              <a class="el-go3d-btn" href="/1969tainan/" target="_blank" rel="noopener noreferrer">Go 3D →</a>
             </div>
             <p class="el-project-desc">1940–1960s Tainan wooden row house digital twin, reconstructing timber joinery, 14-part exploded structure, and daily memory.</p>
           </div>
@@ -374,7 +423,7 @@
           <div>
             <div class="el-card-top">
               <h2 class="el-project-title">Logo-Cube</h2>
-              <a class="el-go3d-btn" href="/logo-cube/">Go 3D →</a>
+              <a class="el-go3d-btn" href="/logo-cube/" target="_blank" rel="noopener noreferrer">Go 3D →</a>
             </div>
             <p class="el-project-desc">A cube born with quiet calm.</p>
           </div>
@@ -394,7 +443,7 @@
           <div>
             <div class="el-card-top">
               <h2 class="el-project-title">Next Project</h2>
-              <a class="el-go3d-btn" href="/next-project/">Go 3D →</a>
+              <a class="el-go3d-btn" href="/next-project/" target="_blank" rel="noopener noreferrer">Go 3D →</a>
             </div>
             <p class="el-project-desc">Upcoming interactive Web 3D experiment and architectural miniature study currently in studio development.</p>
           </div>
@@ -406,12 +455,18 @@
     </section>
   </div>
 
+  <footer class="el-main-footer">
+    <a class="el-footer-brand" href="https://elementslab.net/">ELEMENTS LAB</a>
+    <p class="el-footer-tagline">It's all about Design & Creativity.</p>
+    <hr class="el-footer-divider" />
+    <p class="el-footer-copy">© 2014–2026 Elements Lab. All rights reserved.</p>
+  </footer>
+
   <script>
     (function () {
       var baselineY = 64;
       var rafId = null;
       var latestCoords = null;
-      var isTouching = false;
 
       function renderLight(clientX, clientY) {
         var stage = document.getElementById("elLightStage");
