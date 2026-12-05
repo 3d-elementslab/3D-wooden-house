@@ -147,7 +147,19 @@
       letter-spacing: 0.02em;
       color: #181c22;
     }
+    
+.el-hero-footer h1 a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201, 176, 122, 0.75);
+      padding-bottom: 1px;
+      transition: opacity 0.2s ease, border-color 0.2s ease;
+    }
 
+    .el-hero-footer h1 a:hover {
+      opacity: 0.7;
+      border-bottom-color: #181c22;
+    }
     .el-hero-sub {
       margin: 0;
       font-size: 13px;
@@ -402,7 +414,7 @@
       </div>
 
       <div class="el-hero-footer">
-        <h1>Powered by 實驗元素工作室</h1>
+        <h1>Powered by <a href="https://elementslab.net/" target="_blank" rel="noopener noreferrer">實驗元素工作室</a></h1>
         <p class="el-hero-sub">Web 3D 互動實驗</p>
       </div>
     </section>
