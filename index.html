@@ -300,21 +300,49 @@
       line-height: 1.7;
     }
 
-    /* 與 elementslab.net 主站一致的滿版頁尾 */
+ /* 與 elementslab.net 主站一致的滿版頁尾 */
     .el-main-footer {
-  width: 100%;
-  background: #eef1f5;
-  border-top: 1px solid #c9b07a;
-  color: #1c2026;
-  text-align: center;
-  padding: 36px 20px 32px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-}
+      width: 100%;
+      background: #ffffff;
+      border-top: 1px solid rgba(201, 176, 122, 0.55);
+      color: #1c2026;
+      text-align: center;
+      padding: 36px 20px 32px;
+      font-family: "Century Gothic", -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+    }
 
-.el-footer-brand { color: #181c22; }
-.el-footer-tagline { color: #545d69; }
-.el-footer-divider { background: #d6dce3; }
-.el-footer-copy { color: #6b7280; }
+    .el-footer-brand {
+      display: inline-block;
+      color: #181c22;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+      transition: opacity 0.2s ease;
+    }
+
+    .el-footer-brand:hover {
+      opacity: 0.65;
+    }
+
+    .el-footer-tagline {
+      margin: 0;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      color: #545d69;
+    }
+
+    .el-footer-divider {
+      display: none;
+    }
+
+    .el-footer-copy {
+      margin: 12px 0 0;
+      font-size: 12px;
+      letter-spacing: 0.03em;
+      color: #6b7280;
+    }
     
 
     @media (max-width: 860px) {
@@ -442,12 +470,11 @@
     </section>
   </div>
 
-  <footer class="el-main-footer">
-  <a class="el-footer-brand" href="https://elementslab.net/" target="_blank" rel="noopener noreferrer">實驗元素工作室 | ELEMENTS LAB</a>
-  <p class="el-footer-tagline">It's all about Design & Creativity.</p>
-  <hr class="el-footer-divider" />
-  <p class="el-footer-copy">© 2014–2026 Elements Lab. All rights reserved.</p>
-</footer>
+ <footer class="el-main-footer">
+    <a class="el-footer-brand" href="https://elementslab.net/" target="_blank" rel="noopener noreferrer">實驗元素工作室 | ELEMENTS LAB</a>
+    <p class="el-footer-tagline">It's all about Design & Creativity.</p>
+    <p class="el-footer-copy">© 2014–2026 Elements Lab. All rights reserved.</p>
+  </footer>
 
   <script>
     (function () {
