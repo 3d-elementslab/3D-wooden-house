@@ -129,9 +129,9 @@
 
     .el-hero-footer h1 {
       margin: 0;
-      font-size: 22px;
+      font-size: 16px;
       font-weight: 600;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.02em;
       color: #181c22;
     }
 
@@ -289,46 +289,20 @@
 
     /* 與 elementslab.net 主站一致的滿版頁尾 */
     .el-main-footer {
-      width: 100%;
-      background: #a4c2a5;
-      color: #1c241e;
-      text-align: center;
-      padding: 36px 20px 32px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-    }
+  width: 100%;
+  background: #eef1f5;
+  border-top: 1px solid #c9b07a;
+  color: #1c2026;
+  text-align: center;
+  padding: 36px 20px 32px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
 
-    .el-footer-brand {
-      display: inline-block;
-      margin: 0 0 12px;
-      font-size: 22px;
-      font-weight: 400;
-      letter-spacing: 0.14em;
-      color: #1c241e;
-      text-decoration: none;
-    }
-
-    .el-footer-tagline {
-      margin: 0 0 26px;
-      font-size: 14px;
-      letter-spacing: 0.04em;
-      color: #243026;
-    }
-
-    .el-footer-divider {
-      max-width: 960px;
-      width: 100%;
-      height: 1px;
-      margin: 0 auto 22px;
-      border: 0;
-      background: rgba(255, 255, 255, 0.42);
-    }
-
-    .el-footer-copy {
-      margin: 0;
-      font-size: 12px;
-      letter-spacing: 0.04em;
-      color: #2c382e;
-    }
+.el-footer-brand { color: #181c22; }
+.el-footer-tagline { color: #545d69; }
+.el-footer-divider { background: #d6dce3; }
+.el-footer-copy { color: #6b7280; }
+    
 
     @media (max-width: 860px) {
       .el-grid-3 { grid-template-columns: 1fr; }
@@ -387,7 +361,7 @@
       </div>
 
       <div class="el-hero-footer">
-        <h1>3d.elementslab.net</h1>
+        <h1>powered by 實驗元素工作室</h1>
         <p class="el-hero-sub">Web 3D 互動實驗室</p>
       </div>
     </section>
@@ -456,11 +430,11 @@
   </div>
 
   <footer class="el-main-footer">
-    <a class="el-footer-brand" href="https://elementslab.net/">ELEMENTS LAB</a>
-    <p class="el-footer-tagline">It's all about Design & Creativity.</p>
-    <hr class="el-footer-divider" />
-    <p class="el-footer-copy">© 2014–2026 Elements Lab. All rights reserved.</p>
-  </footer>
+  <a class="el-footer-brand" href="https://elementslab.net/" target="_blank" rel="noopener noreferrer">ELEMENTS LAB</a>
+  <p class="el-footer-tagline">It's all about Design & Creativity.</p>
+  <hr class="el-footer-divider" />
+  <p class="el-footer-copy">© 2014–2026 Elements Lab. All rights reserved.</p>
+</footer>
 
   <script>
     (function () {
