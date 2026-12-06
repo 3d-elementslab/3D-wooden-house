@@ -908,21 +908,21 @@
 
       controls.update();
 
-      if (!isAssemblyActive && now - lastActionTime > 3800) {
+      if (!isAssemblyActive && now - lastActionTime > 3500) {
         if (!isRoaming) {
           isRoaming = true;
           roamTime = 0;
           roamSpeedFactor = 0;
         }
-        roamSpeedFactor = Math.min(roamSpeedFactor + 0.011, 1);
+        roamSpeedFactor = Math.min(roamSpeedFactor + 0.02, 1);
         const smoothEase = roamSpeedFactor * roamSpeedFactor * (3 - 2 * roamSpeedFactor);
 
-        roamTime += 0.010 * smoothEase;
-        const ampScale = (isMobile ? 1.0 : 0.45) * smoothEase;
+        roamTime += 0.018 * smoothEase;
+        const ampScale = (isMobile ? 1.0 : 0.65) * smoothEase;
 
-        cubeRoot.position.x = Math.sin(roamTime * 0.65) * 3.2 * ampScale;
-        cubeRoot.position.y = Math.sin(roamTime * 0.45) * 2.0 * ampScale;
-        cubeRoot.position.z = Math.sin(roamTime * 0.35) * 1.6 * ampScale;
+        cubeRoot.position.x = Math.sin(roamTime * 0.65) * 4.2 * ampScale;
+        cubeRoot.position.y = Math.sin(roamTime * 0.45) * 2.8 * ampScale;
+        cubeRoot.position.z = Math.sin(roamTime * 0.35) * 2.5 * ampScale;
         cubeRoot.rotation.y += 0.0035 * smoothEase;
       }
 
