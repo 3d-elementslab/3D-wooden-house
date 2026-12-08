@@ -918,11 +918,11 @@
         const smoothEase = roamSpeedFactor * roamSpeedFactor * (3 - 2 * roamSpeedFactor);
 
         roamTime += 0.018 * smoothEase;
-        const ampScale = (isMobile ? 1.0 : 0.65) * smoothEase;
+        const ampScale = (isMobile ? 1.0 : 0.85) * smoothEase;
 
         cubeRoot.position.x = Math.sin(roamTime * 0.65) * 7.5 * ampScale;
-        cubeRoot.position.y = Math.sin(roamTime * 0.45) * 2.8 * ampScale;
-        cubeRoot.position.z = Math.sin(roamTime * 0.29) * 2.5 * ampScale;
+        cubeRoot.position.y = Math.sin(roamTime * 0.45) * 3.6 * ampScale;
+        cubeRoot.position.z = Math.sin(roamTime * 0.29) * 3.2 * ampScale;
         cubeRoot.rotation.y += 0.0035 * smoothEase;
       }
 
