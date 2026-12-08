@@ -917,7 +917,7 @@
         roamSpeedFactor = Math.min(roamSpeedFactor + 0.02, 1);
         const smoothEase = roamSpeedFactor * roamSpeedFactor * (3 - 2 * roamSpeedFactor);
 
-        roamTime += 0.010 * smoothEase;
+        roamTime += 0.008 * smoothEase;
         const ampScale = (isMobile ? 1.0 : 0.85) * smoothEase;
 
         cubeRoot.position.x = Math.sin(roamTime * 0.65) * 7.5 * ampScale;
